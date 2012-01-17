@@ -1,6 +1,6 @@
 Just run the tool passing the bugreport as parameter. 
 
-I use the wrapper script, copied both of the them (the wrapper script "chkbugreport" and the jar file "chkbugreport.jar") to $HOME/bin/, so then from anywhere on my computer I can use it like this:
+I use the wrapper script, copied both of the them (the wrapper script "[[chkbugreport]]" and the jar file "chkbugreport.jar") to $HOME/bin/, so then from anywhere on my computer I can use it like this:
 
 `$ chkbugreport thebugreport.txt`
 
