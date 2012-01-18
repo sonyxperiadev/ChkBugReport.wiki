@@ -7,6 +7,7 @@ The generated report is in HTML format (or more exactly, a collection of HTML, t
 If you find some information to be incorrect (broken link, wrong info, false error, etc), feel free to contact me: Pal Szasz (pal.szasz@sonyericsson.com).
 
 * [[Where to obtain it]]
+* [[How to install it]]
 * [[How to use it]]
 * [[What does the bugreport report contain]]
 * [[What does the traceview report contain]]
