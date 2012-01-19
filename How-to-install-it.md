@@ -31,6 +31,6 @@ To set up the script:
 * Save this script (or download it from the **Code/Downloads** section) in $HOME/bin/
 * Make it executable (`chkmod +x $HOME/bin/chkbugreport`)
 * Download **chkbugreport.jar** at the same location
-* Make sure $HOME/bin is in your PATH (append `export PATH=$HOME/bin:$PATH` to **$HOME/.profile**).
+* Make sure $HOME/bin is in your PATH (append `export PATH=$HOME/bin:$PATH` to **$HOME/.profile**. NOTE: you might need to log off and back in again for this to take effect.).
 
 Then you could just execute `chkbugreport bugreport.txt` anywhere.
