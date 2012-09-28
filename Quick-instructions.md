@@ -12,6 +12,10 @@ But of course you can use the jar file as well:
 
 The bugreport can be compressed (as .gz or in a zip file) or plain text file. The tool will create a folder (with the input file's name and the "_out" suffix appended) and create all files under that folder (and some subfolders). You should open the "index.html" file from this folder (Chrome or Firefox highly suggested).
 
+If you don't have a bugreport, create one:
+
+`$ adb bugreport > bugreport.txt`
+
 Note that chkbugreport has an extra functionality: it can process profiling data as well created for traceview. The result will be similar: a folder with a bunch of html and image files. To use it with tracefiles add the "-t" option on the command line:
 
 `$ chkbugreport -t something.prof`
