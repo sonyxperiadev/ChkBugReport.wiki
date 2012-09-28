@@ -41,3 +41,21 @@ Every time a database is read or written, or a content prover is queried or upda
 ChkBugReport then extracts these logs (which contain a subset of the accesses) and creates both statistics (http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_deadlock_out/data/f00061.html#ch657) and charts from it:
 
 ![content_query_sample chart](http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_deadlock_out/data/sample_graph_content_query_sample___alt.png)
+
+Then you can use this information to find applications which are writing to the database too often, and thus making the phone slow.
+
+
+## Other charts
+
+Similar to content updates and queries, some other operations are also measured and logged with a calculated probability:
+
+* dvm_lock_sample charts can show when an object is locked for too long:
+
+![dvm_lock_sample chart](http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_aidldeadlock_out/data/sample_graph_dvm_lock_sample___alt.png)
+
+* binder_sample charts can show when an AIDL call takes too long time:
+
+![binder_sample chart]
+(http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_aidldeadlock_out/data/sample_graph_binder_sample_alt___alt.png)
+
+Note that the binder charts are created twice: once for the calling process and once for the interface name
