@@ -14,7 +14,30 @@ TODO: IMG
 
 TODO: IMG
 
-* Also detected exceptions, ANRs are marked in a similar way.
+* Also detected exceptions, ANRs and configuration changes (e.g. rotating the phone) are marked in a similar way.
 * Create a spam toplist (shows which applications are producing most of the logs): http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_aidldeadlock_out/data/f00048.html#ch667
 * Create a log level distribution table, which shows how many log lines of different error levels there are: http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_aidldeadlock_out/data/f00050.html#ch669
 * Create memory usage graphs for each process: ![Memory usage of system_server](http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_deadlock_out/data/gc_system_144.png)
+
+# Event log
+
+The event log format is more strict, and thus much better to process, thus more information can be extracted from it. Some of the information is similar to the system log:
+
+* The log lines are highlighted just like for the system log
+* The detected ANRs are also marked at the side
+* Memory usage is also extracted in a similar way
+* Spam top list is also created
+
+However there are some extra information as well:
+
+## Activity launch times
+
+Every time an activity is started, android logs how much time it needed to start up. These logs are extracted and added into a table (which can be sorted easily, by just clicking on the headers): http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_deadlock_out/data/f00059.html#ch647
+
+## Database and content provider statistics
+
+Every time a database is read or written, or a content prover is queried or updated, android measures the time it took to execute the operation. Since there are many database access, android cannot log each of them, so instead it calculates a probability from the execution time. For example if the threshold is 500ms, then every access which takes at least 500ms will be logged. If an operation takes 250ms, then there is a 50% chance that it will be logged.
+
+ChkBugReport then extracts these logs (which contain a subset of the accesses) and creates both statistics (http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_deadlock_out/data/f00061.html#ch657) and charts from it:
+
+![content_query_sample chart](http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_deadlock_out/data/sample_graph_content_query_sample___alt.png)
