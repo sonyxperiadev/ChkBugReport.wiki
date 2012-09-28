@@ -1,3 +1,5 @@
+[[HOME]] > [[How to use it]]
+
 For a complete list of parameters just run the tool without any arguments. As of now the following parameters are handled:
 
 *   -ds:file    - Use file as dumsys output (almost same as -pb)
