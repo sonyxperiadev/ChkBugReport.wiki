@@ -12,7 +12,7 @@ The bugreport can be compressed (as .gz or in a zip file) or plain text file. Th
 
 Note that chkbugreport has an extra functionality: it can process profiling data as well created for traceview. The result will be similar: a folder with a bunch of html and image files. To use it with tracefiles add the "-t" option on the command line:
 
- $ chkbugreport -t something.prof
+`$ chkbugreport -t something.prof`
 
 You can generate this profiling data like this:
 
@@ -44,6 +44,4 @@ For a complete list of parameters just run the tool without any arguments. As of
 
 Extra options (less frequently needed):
 
-*   --frames    - Use HTML frames when processing bugreport (default)
-*   --no-frames - Don't use HTML frames when processing bugreport
 *   --silent    - Supress all output except fatal errors
