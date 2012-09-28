@@ -64,3 +64,29 @@ Similar to content updates and queries, some other operations are also measured 
 (http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_aidldeadlock_out/data/sample_graph_binder_sample_alt___alt.png)
 
 Note that the binder charts are created twice: once for the calling process and once for the interface name
+
+## AM Graph
+
+The tool extracts all activity and service lifecycle events and shows it in a table: http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_deadlock_out/data/ic_pop_out.png
+
+**Note:** the table rows can be re-ordered by dragging them.
+
+The color coding is the following:
+
+* white means the process was not running
+* light red shows when the process was alive
+* dark red shows when the service/activity as in the created state
+* green shows when the activity was resumed
+* yellow is used to mark areas where there are too many changes to show and it doesn't fit in the chart
+
+## AM Stats
+
+Similarly to the above, statistics are also created from the data, so one can see how often was a service/activity in the memory: http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_deadlock_out/data/f00066.html#ch699
+
+**Note:** You can sort the table by clicking on the columns. However when you want to sort on time, don't sort of the formatted time (e.g. **2m42s98ms**) but instead sort on the millisecond time.
+
+## AM Proc stats
+
+Since several services and activities can run in the same process, one extra service does not always have a big impact on memory. An extra linux process can. So the tool creates a similar statistics based on process starts/kills: http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_deadlock_out/data/f00067.html#ch702
+
+An interesting column to look at is the "Restart after kill count". This will show how many times a process was restarted after being killed due to too many background processes. The "Avg restart after kill time" shows the average time. If this value is below 60 seconds (60000 milliseconds) then it means the processes was restarted within a minute, which means the system has too many background processes which play ping-pong with each other.
