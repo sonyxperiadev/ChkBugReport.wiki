@@ -4,6 +4,18 @@
 
 By simply adding the **--browser** argument, chkbugreport will try to open the result in the default browser. You can make this the default behaviour by adding **openBrowser=true** to **~/.chkbugreport** (create the file if needed)
 
+# File formats
+
+ChkBugReport tries to be as flexible as possible regarding the file format:
+
+* It should support any line endings (even crazy ones like 0x0d 0x0d)
+* It should handle gzipped bugreports
+* It should handle zipped bugreports (it will scan the zip for the first file which looks like a bugreport)
+
+# Android version
+
+Please note that the format of the bugreport changes with each android version, so some version might not be supported completely. Also the contents (i.e. which data is saved) varies from phone to phone, so some information might be missing.
+
 # Tables
 
 Some of the tables support sorting: if there is such a hint before the table, you can click on the columns to sort the data alphabetically. You can hold down **Shift** to sort on multiple columns.
