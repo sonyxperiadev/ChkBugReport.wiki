@@ -8,11 +8,11 @@ Here is a simple example: http://sonyericssondev.github.com/ChkBugReport/example
 
 * As a first step, there is a simple coloring, based on the error level. Also the pids are converted to links, so you can find the logging process easily.
 
-TODO: IMG
+![log screenshot](http://sonyericssondev.github.com/ChkBugReport/images/ss_systemlog_00.png)
 
 * Launching of activities are detected and marked with a sidenote:
 
-TODO: IMG
+![log screenshot](http://sonyericssondev.github.com/ChkBugReport/images/ss_systemlog_01.png)
 
 * Also detected exceptions, ANRs and configuration changes (e.g. rotating the phone) are marked in a similar way.
 * Create a spam toplist (shows which applications are producing most of the logs): http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_aidldeadlock_out/data/f00048.html#ch667
