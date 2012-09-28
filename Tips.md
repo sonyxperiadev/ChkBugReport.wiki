@@ -1,5 +1,9 @@
 [[HOME]] > [[How to use it]]
 
+# Open in browser
+
+By simply adding the **--browser** argument, chkbugreport will try to open the result in the default browser. You can make this the default behaviour by adding **openBrowser=true** to **~/.chkbugreport** (create the file if needed)
+
 # Analyzing logs
 
 You don't need to have a full bugreport to use this tool. You could download a logger application from the market, which will continuously save the system/main/event logs on the sdcard. This way you can get usage data from several hours.
