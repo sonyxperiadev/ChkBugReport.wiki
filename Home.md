@@ -12,3 +12,4 @@ If you find some information to be incorrect (broken link, wrong info, false err
 * [[What does the bugreport report contain]]
 * [[What does the traceview report contain]]
 * [[Extending ChkBugReport]]
+* [[Examples]]
