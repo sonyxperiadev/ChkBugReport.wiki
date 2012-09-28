@@ -1,3 +1,5 @@
+[[Home]]
+
 You can find the sourcecode on github:
 
 `git://github.com/sonyericssondev/ChkBugReport.git`
