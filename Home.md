@@ -11,4 +11,4 @@ If you find some information to be incorrect (broken link, wrong info, false err
 * [[How to use it]]
 * [[What does the bugreport report contain]]
 * [[What does the traceview report contain]]
-* [[Tips and tricks]]
+* [[Extending ChkBugReport]]
