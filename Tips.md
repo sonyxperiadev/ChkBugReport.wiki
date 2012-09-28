@@ -4,6 +4,16 @@
 
 By simply adding the **--browser** argument, chkbugreport will try to open the result in the default browser. You can make this the default behaviour by adding **openBrowser=true** to **~/.chkbugreport** (create the file if needed)
 
+# Tables
+
+Some of the tables support sorting: if there is such a hint before the table, you can click on the columns to sort the data alphabetically. You can hold down **Shift** to sort on multiple columns.
+
+Some other tables might support reordering (there will be a hint/note regarding this before the table), in which case you can drag rows and move them up or down.
+
+The data of some tables are exported as CSV (comma separated values) files as well, in which case you can open them up in excel or open office and do your own statistics/filtering/sorting/etc.
+
+If ChkBugReport can find the sqlite jdbc driver in the classpath (for example sqlitejdbc-v056.jar), then the data of some tables (and some other data as well, like stacktraces) will be imported into a newly created SQLite database as well.
+
 # Analyzing logs
 
 You don't need to have a full bugreport to use this tool. You could download a logger application from the market, which will continuously save the system/main/event logs on the sdcard. This way you can get usage data from several hours.
@@ -18,4 +28,3 @@ When you want to process the logs, extract them from the sdcard and execute:
 * The **-el:file** argument will load the event log
 
 Of course the generated report will be much more limited, since a lot of information is missing (for example the name of processes), so chkbugreport tries to guess what it can. But even only from the logs many information can be extracted, for example the battery usage.
-
