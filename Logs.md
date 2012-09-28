@@ -17,4 +17,4 @@ TODO: IMG
 * Also detected exceptions, ANRs are marked in a similar way.
 * Create a spam toplist (shows which applications are producing most of the logs): http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_aidldeadlock_out/data/f00048.html#ch667
 * Create a log level distribution table, which shows how many log lines of different error levels there are: http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_aidldeadlock_out/data/f00050.html#ch669
-
+* Create memory usage graphs for each process: ![Memory usage of system_server](http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_deadlock_out/data/gc_system_144.png)
