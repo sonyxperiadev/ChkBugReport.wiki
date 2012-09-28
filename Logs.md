@@ -44,6 +44,11 @@ ChkBugReport then extracts these logs (which contain a subset of the accesses) a
 
 Then you can use this information to find applications which are writing to the database too often, and thus making the phone slow.
 
+**Note:** These charts are created twice. In both cases the timeline is shown on the X axis. The version shown above contains a row for each process, the bars show the time and length of the operation. The color of the bar depends on the calculated percentage.
+
+In the other version (shown below) all the bars are shown together, the Y axis shows the calculated percentage and there is a color allocated for each process:
+
+![content_query_sample chart](http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_deadlock_out/data/sample_graph_content_query_sample.png)
 
 ## Other charts
 
