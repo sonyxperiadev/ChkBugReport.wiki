@@ -67,7 +67,7 @@ Note that the binder charts are created twice: once for the calling process and 
 
 ## AM Graph
 
-The tool extracts all activity and service lifecycle events and shows it in a table: http://sonyxperiadev.github.com/ChkBugReport/examples/bugreport_deadlock_out/data/ic_pop_out.png
+The tool extracts all activity and service lifecycle events and shows it in a table: http://sonyxperiadev.github.com/ChkBugReport/examples/bugreport_deadlock_out/data/f00065.html
 
 **Note:** the table rows can be re-ordered by dragging them.
 
