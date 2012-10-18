@@ -8,4 +8,4 @@ Each plugin in ChkBugReport can contribute a snippet of info regarding a process
 * Memory information from other sources
 * etc
 
-Here is an example: http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_aidldeadlock_out/data/f00149.html#ch414
+Here is an example: http://sonyxperiadev.github.com/ChkBugReport/examples/bugreport_aidldeadlock_out/data/f00149.html#ch414
