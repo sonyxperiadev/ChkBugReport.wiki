@@ -8,7 +8,7 @@ The bugreport can contain several set of stacktraces:
 
 ChkBugReport parses all these sections and visualizes them in a more human friendly way. For example clicking on the thread name will collapse/expand the stack trace, so you can have a nicer overview. It also extract the priority and policy of the process and shows as icons:
 
-http://sonyericssondev.github.com/ChkBugReport/examples/bugreport_deadlock_out/data/f00034.html#ch504
+http://sonyxperiadev.github.com/ChkBugReport/examples/bugreport_deadlock_out/data/f00034.html#ch504
 
 It also detects if a thread is waiting on another one, and checks if there is a deadlock (i.e. circular dependency). In such case an item will be added to the **Errors** chapter. 
 
