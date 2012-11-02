@@ -39,7 +39,7 @@ For example save the following xml file as $HOME/.chkbugreport-plugins/example.x
                     <dataset id="level" name="Battery level" type="plot" min="0" max="100" />
                     <dataset id="screen" name="Screen on" type="state" colors="#0f0,#ff0,#f00" />
                     <dataset id="am" name="ActivityManager" type="event" colors="#080,#f00" />
-                    <filter log="event" matchLine="battery_level: \[(.*),.*,.*\]" dataset="level" />
+                    <filter log="event" matchLine="battery_level: .(.*),.*,.*\\]" dataset="level" />
                     <filter log="event" matchLine="screen_toggled: (.)" dataset="screen" />
                     <filter log="event" matchLine="am_proc_start: " dataset="am" value="0" />
                     <filter log="event" matchLine="am_proc_died: " dataset="am" value="1" />
