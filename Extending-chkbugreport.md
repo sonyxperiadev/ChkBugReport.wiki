@@ -47,3 +47,16 @@ For example save the following xml file as **~/.chkbugreport/example.xml**:
             </chapter>
         </generate>
     </plugin>
+
+Format of the xml files:
+* The plugin of course must have the "<plugin>" tag as root.
+* Inside the <plugin> tag, there can be any number of <load> and <generate> tags, however the <load> tags are not implemented as of yet. The <load> tags are supposed to pre-load data, and the <generate> tag is supposed to create the report based on the pre-loaded data
+* The <generate> tag can contain any number of <chapter> tags. The chapter names can contain the unix style path separator ('/') which can be used to create sub-chapters.
+* The <chapter> nodes contain the actual report contents. Currently only <text> and <logchart> is supported. The <text> tag will simply add the defined text to the generated output. The <logchart> tag can create simple charts (like the example above) based on the log files.
+
+The <logchart> tag requires one or more <dataset> and one or more <filter> tag. 
+
+The <dataset> tag specifies a set of data to be plotted. It can be plotted in three different ways:
+* If type="plot", then it will be plotted normally on a 2D plot, where the time is on the X axis and the extract value on the Y axis. This can be used to plot used memory or the battery level.
+* If type="state", then it will be plotted below the main plot as a horizontal strip, who's background is filled according to the state value extracted. This can be used to plot the state of the screen (on or off) or the state of the data connection.
+* If type="event", then it will be plotted also below the main plot, and for each data in the dataset a small vertical line will be drawn, to mark the position of an event on the timeline.
