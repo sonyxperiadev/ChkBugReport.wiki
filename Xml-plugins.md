@@ -27,13 +27,45 @@ The "hook" tag is used to modify the behavior of other plugins. The "load" tag i
 
 When present, it is used to modify the behavior of other plugins. That's why the "into" attribute is mandatory, and must contain the name of an internal plugin. The syntax of the hook is then dependent on the target plugin. Currently, only the log plugins (i.e. SystemLogPlugin, MainLogPlugin and EventLogPlugin) have support for hooks.
 
+#### BatteryInfoPlugin
+
+This plugin supports adding extra info into the battery chart. For example:
+
+    <hook into="BatteryInfoPlugin">
+        <logchart>
+            <dataset id="batt" name="Battery" type="state" colors="#fc8,#00f,#0f0,#f00" />
+            <filter log="event" matchTag="battery_status" matchMsg="..*,.*,.*,(.*),.*\]" dataset="batt" />
+        </logchart>
+    </hook>
+
+The syntax of the logchart is exactly the same as below (under "Generate")
+
 #### LogPlugin
 
-    TODO
+It's possible to hide log lines matching a regular expression, add notes to log lines or to mark bugs in the log. Example:
+
+    <hook into="SystemLogPlugin">
+        <filter matchTag="WindowManager" matchMsg="Lock screen displayed!">
+            <!-- Add a red side-note to the log -->
+            <note text="Lockscreen" error="true" />
+        </filter>
+        <filter matchMsg="Start proc com.google.android.youtube">
+            <!-- Add a yellow side-note to the log -->
+            <note text="YouTube" />
+        </filter>
+        <filter matchTag="ConnectivityService" matchMsg="Attempting to switch to BLUETOOTH_TETHER">
+            <!-- Create a link from the "Errors" chapter -->
+            <bug title="Something's fishy" text="Lok at the log. Can you believe it?!" prio="100" type="phone err" />
+        </filter>
+        <filter matchTag="BackupManagerService">
+            <!-- Delete log lines -->
+            <hide />
+        </filter>
+    </hook>
 
 ### Load
 
-The "load" tag is used only to collect data. Currently it's not used.
+The "load" tag is used only to collect data. Currently it's not used. In the future it will be used to create tables in the databases and populate it from the log or from other data source.
 
 ### Generate
 
