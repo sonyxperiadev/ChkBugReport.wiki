@@ -30,7 +30,7 @@ If you are using Linux or Mac OSX, you could use the wrapper script:
 
 To set up the script:
 
-* Save this script (or download it from the **Code/Downloads** section) in $HOME/bin/
+* Save this script (or download it from http://sonyxperiadev.github.com/ChkBugReport/download/chkbugreport) in $HOME/bin/
 * Make it executable (`chkmod +x $HOME/bin/chkbugreport`)
 * Download **chkbugreport.jar** at the same location
 * Make sure $HOME/bin is in your PATH (append `export PATH=$HOME/bin:$PATH` to **$HOME/.profile**. NOTE: you might need to log off and back in again for this to take effect.).
