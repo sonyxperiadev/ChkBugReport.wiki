@@ -25,7 +25,7 @@ The "hook" tag is used to modify the behavior of other plugins. The "load" tag i
 
 ### Hook
 
-When present, it is used to modify the behavior of other plugins. That's why the "into" attribute is mandatory, and must contain the name of an internal plugin. The syntax of the hook is then dependent on the target plugin. Currently, only the log plugins (i.e. SystemLogPlugin, MainLogPlugin and EventLogPlugin) have support for hooks.
+When present, it is used to modify the behavior of other plugins. That's why the "into" attribute is mandatory, and must contain the name of an internal plugin. The syntax of the hook is then dependent on the target plugin. Currently the following plugins have support for hooks:
 
 #### BatteryInfoPlugin
 
@@ -40,7 +40,7 @@ This plugin supports adding extra info into the battery chart. For example:
 
 The syntax of the logchart is exactly the same as below (under "Generate")
 
-#### LogPlugin
+#### SystemLogPlugin, MainLogPlugin and EventLogPlugin
 
 It's possible to hide log lines matching a regular expression, add notes to log lines or to mark bugs in the log. Example:
 
@@ -87,3 +87,30 @@ The "dataset" tag specifies a set of data to be plotted. It can be plotted in th
 * If type="event", then it will be plotted also below the main plot, and for each data in the dataset a small vertical line will be drawn, to mark the position of an event on the timeline.
 
 The "filter" tag is used to fill the datasets with data extracted from the log. It should contain at least one regexp pattern to match either the whole log line, the logtag or the message. If the log line matches, and one of the regexp patterns contain a group, then the value from the group is extracted, converted to integer and stored as data in the specified data set. If no groups are present, then the "filter" tag must define the values to insert at the given timestamp using the "value" attribute.
+
+Example:
+
+        <chapter name="Example/Test 1">
+            <text>This is just some example test</text>
+            <logchart name="Battery level" file="ex_battery_level">
+                <dataset id="level" name="Battery level" type="plot" min="0" max="100" />
+                <dataset id="screen" name="Screen on" type="state" colors="#0f0,#ff0,#f00" />
+                <dataset id="am" name="ActivityManager" type="event" colors="#080,#f00" />
+                <filter log="event" matchTag="battery_level" matchMsg=".(.*),.*,.*\]" dataset="level" />
+                <filter log="event" matchTag="screen_toggled" matchMsg="(.)" dataset="screen" />
+                <filter log="event" matchTag="am_proc_start" dataset="am" value="0" />
+                <filter log="event" matchTag="am_proc_died" dataset="am" value="1" />
+            </logchart>
+        </chapter>
+
+#### Log
+
+The "log" tag simply creates a filtered log. The syntax is a simplified version of the "logchart" filter: "filter" tags specify which log lines should be included. Example:
+
+        <chapter name="My stuff/Log">
+            <log>
+                <filter log="event" matchTag="battery_level" matchMsg=".(.*),.*,.*\]" />
+                <filter log="event" matchTag="screen_toggled" matchMsg="(.)" />
+            </log>
+        </chapter>
+
