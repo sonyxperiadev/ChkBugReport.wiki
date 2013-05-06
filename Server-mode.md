@@ -6,3 +6,9 @@ In the long term our goal is to fit this tool nicely in the bug hunting process:
 
 Due to technical reasons, this is not possible when generating static html files, which are opened by the browser directly. For this to work, we need a web server. That's why the latest version of ChkBugReport contains a tiny little web server integrated, which can be started with the **--server** command line argument.
 
+When in server mode, the tool still creates the static html pages, and it will serve them to the browser. However now there are a few extra pages visible as well. For example under **"System log"**, next to the **"Log"** chapter, there is now a **"Log (editable)"** chapter as well. This one is dynamically generated, and the user can filter the log and add comments to it. 
+
+**NOTE:** The extra changes are saved to a file next to the original bugreport file. If the original file was called **"bugreport.txt"**, then all the changes will be saved to **"bugreport.txt.dat"**. So in case you want to hand over the bugreport file to someone else, make sure you send this extra file as well. No need to send the generated output folder, that can always be rebuilt from the original file.
+
+**NOTE:** The extra information (filtered log, comments) are visible **ONLY** when using the server mode. They are not part of the static html files.
+
