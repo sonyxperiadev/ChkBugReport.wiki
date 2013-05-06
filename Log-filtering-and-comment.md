@@ -24,3 +24,16 @@ By clicking on the header of the filter box, you can collapse it:
 ![log header](http://sonyxperiadev.github.com/ChkBugReport/images/log_filter_collapsed.png)
 
 # Commenting
+
+You can add comments to log lines by simply clicking on the **"Comment"** button which is visible when you hover above a line:
+
+![log header](http://sonyxperiadev.github.com/ChkBugReport/images/log_00.png)
+
+![log header](http://sonyxperiadev.github.com/ChkBugReport/images/log_01.png)
+
+![log header](http://sonyxperiadev.github.com/ChkBugReport/images/log_02.png)
+
+When hovering above comments, you can click on the buttons to edit or delete the comment, or to add one more comment (for eg. a reply) to the same line.
+
+![log header](http://sonyxperiadev.github.com/ChkBugReport/images/log_03.png)
+
