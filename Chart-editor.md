@@ -13,7 +13,7 @@ The Chart editor window contains 3 parts:
 * The window showing the content of the chart, in the top-right corner. This window shows which data sets are included in the chart. You can remove the data sets by clicking on the **Del** link. You can collapse this window by clicking on the header.
 * The window showing all the available datasets in a tree-view. This window is also collapsible. To add a dataset to the chart, simply click on it.
 
-![log header](http://sonyxperiadev.github.com/ChkBugReport/images/chart_editor.png)
+![log header](http://sonyxperiadev.github.com/ChkBugReport/images/chart_editor_00.png)
 
 **Note:** that if you have external xml plugins, which generate charts as well, their datasets will be available here as well! However, if you are planning to give the bugreport to someone else, with a chart which contains such a dataset, the other person must have the same external xml plugin file as well!  
 
