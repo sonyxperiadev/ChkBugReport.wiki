@@ -3,3 +3,12 @@ Next to the **"Log"** chapters (under **"System Log"**, **"Event Log"** and **"K
 In order to start filtering the log, you need to create a filter group. These are a collection of filter rules. You can create them by simply clicking on the "New filter" in the header:
 
 ![log header](http://sonyxperiadev.github.com/ChkBugReport/images/log_header.png)
+
+After a filter is created, you can select it in the combo box, to the left of the "New filter" button.
+When a filter is selected, you can add and remove filter rules:
+
+![log header](http://sonyxperiadev.github.com/ChkBugReport/images/log_filter.png)
+
+To add a new filter, just fill in the [regular expression](http://en.wikipedia.org/wiki/Regular_expression) for the tag, the message or the whole line and click **"Add new filter"**. You can choose to hide or show the matched lines. By default all lines are visible, so the default action is to hide lines. But you could create a filter to first hide all the lines, and then to show only the matching ones.
+
+
