@@ -2,3 +2,4 @@ Next to the **"Log"** chapters (under **"System Log"**, **"Event Log"** and **"K
 
 In order to start filtering the log, you need to create a filter group. These are a collection of filter rules. You can create them by simply clicking on the "New filter" in the header:
 
+![log header](http://sonyxperiadev.github.com/ChkBugReport/images/log_header.png)
