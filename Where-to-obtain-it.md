@@ -7,6 +7,6 @@ You can find the sourcecode on github:
 Precompiled binaries:
 
 * http://sonyxperiadev.github.com/ChkBugReport/download/chkbugreport
-* http://sonyxperiadev.github.com/ChkBugReport/download/chkbugreport-0.4-188.jar
+* http://sonyxperiadev.github.com/ChkBugReport/download/chkbugreport-0.5-203.jar
 
 (note that the precompiled binary is probably older then the source code, so to get the latest version, use the source code instead)
