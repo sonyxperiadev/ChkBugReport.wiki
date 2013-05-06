@@ -11,4 +11,9 @@ When a filter is selected, you can add and remove filter rules:
 
 To add a new filter, just fill in the [regular expression](http://en.wikipedia.org/wiki/Regular_expression) for the tag, the message or the whole line and click **"Add new filter"**. You can choose to hide or show the matched lines. By default all lines are visible, so the default action is to hide lines. But you could create a filter to first hide all the lines, and then to show only the matching ones.
 
+You can delete the filter group as well, just click on the **"Delete filter group"** button (and confirm the popup dialog).
+
+By clicking on the header of the filter box, you can collapse it:
+
+![log header](http://sonyxperiadev.github.com/ChkBugReport/images/log_filter_collapsed.png)
 
