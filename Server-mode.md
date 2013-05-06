@@ -12,6 +12,8 @@ When in server mode, the tool still creates the static html pages, and it will s
 
 **NOTE:** The extra information (filtered log, comments) are visible **ONLY** when using the server mode. They are not part of the static html files.
 
+**NOTE: This feature is still experimental!**
+
 Currently the following extra features are available with server mode:
 
 * [[Log filtering and comment]]
